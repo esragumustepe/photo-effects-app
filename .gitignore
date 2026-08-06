@@ -1,0 +1,13 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Test çıktıları
+backend/*.jpg
+backend/server.log
+
+# IDE
+.vscode/
+.idea/
